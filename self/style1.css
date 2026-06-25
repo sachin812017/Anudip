@@ -1,0 +1,68 @@
+*{
+	padding:0px;
+	marging:0px;
+}
+.container{
+	width:1350px;
+	height:auto;
+	min-height:600px;
+	margin:0 auto;
+	background-color:#F5F5F5;
+}
+.header{
+	width:1350px;
+	height:150px;
+}
+.logo{
+	width:200px;
+	float:left;
+	height:150px;
+	
+}
+.logo a img{
+	width:200px;
+	height:150px;
+}
+.menu{
+	width:auto;
+	height:10px;
+	float:left;
+	margin-left:50px
+}
+.menu nav ul li{
+	display:inline;
+	padding:10px;
+	margin:0 10px;
+	font-size:20px;
+	text-decoration:none;
+}
+.menu nav ul li a{
+	text-decoration:none;
+	margin:0 50px;
+}
+
+.menu nav ul li a:hover{
+	color:red
+}
+.banner_news{
+	width:1350px;
+	height:300px;
+	margin-top:10px;
+}
+.banner{
+	width:600px;
+	height:300px;
+	float:left;
+}
+.banner img{
+	width:600px;
+	height:300px;
+}
+.news{
+	margin-left:50px;
+	float:left;
+}
+.news ul li{
+	padding:10px;
+	
+}
