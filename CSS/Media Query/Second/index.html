@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -7,7 +7,7 @@
     <title>Document</title>
     <style>
         body {
-            background-color: black;
+            background-color: blue;
             color: cornsilk;
         }
 
@@ -56,4 +56,65 @@
     </script>
 </body>
 
+</html>
+ -->
+
+<!DOCTYPE html>
+    <head>
+    <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body{
+                background-color: yellow;
+            }
+            .menu-btn{
+                display: none;
+                
+            }
+            .menu{
+                background-color: blueviolet;
+            }
+            .menu-item{
+                display: inline;
+                margin:20px;
+                background-color: cyan;
+            }
+            @media screen and (max-width:400px){
+                body{
+                    background-color: burlywood;
+                }
+                .menu{
+                    background-color: cadetblue;
+                }
+                .menu-btn{
+                    display: block;
+                }
+                .menu-item{
+                    display:none;
+                }
+            }
+            
+        </style>
+        <script>
+            function handleMenu(props){
+                const btn = document.getElementsByClassName('menu-btn');
+                if(props == 'open'){
+                    document.getElementsByClassName('menu').style.display='block';
+                }
+
+                console.log(props)
+
+            }
+        </script>
+    </head>
+    <body>
+        <div class="menu-btn" onclick="handleMenu('open')">Menu Button</div>
+        <div class="menu">
+            <div class="menu-item">Home</div>
+            <div class="menu-item">About</div>
+            <div class="menu-item">Services</div>
+            <div class="menu-item">Contact</div>
+        </div>
+    </body>
 </html>
