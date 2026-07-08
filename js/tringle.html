@@ -1,0 +1,50 @@
+<html>
+<!-- //lab 1 take three inputs of number from user and these three nos represents the sides of triangle. now check wheather the triangle is issocaliace or equilaterl or none of the above, you can also check wheather the sides satisfy the pythogorus theorum.
+Note:- you have to check user must enter the numbers, text are not allowed. 
+
+\(a = 3\), \(b = 4\), \(c = 5\)
+Math: \(3^2 + 4^2 = 5^2\)
+Calculation: \(9 + 16 = 25\)
+-->
+
+
+<body>
+    <p>First entered value : <b id="num1"></b></p>
+    <p>Second entered value : <b id="num2"></b></p>
+    <p>Third entered value : <b id="num3"></b></p><br><br>
+    <p>Result : <b id="tringleTypeResult"></b></p><br>
+    <button class="tringleType" onclick="handleTringleType()">Check Tringle Type</button>
+    <button class="pythogorousCheck" onclick="checkPythagoreanTheorem()">Check Pythogorous Satisfied</button>
+    <script>
+        let x = parseInt(prompt("Enter first number:"));
+        let y = parseInt(prompt("Enter second number:"));
+        let c = parseInt(prompt("Enter third number:"));
+        if (x <= 0 || y <= 0 || c <= 0 || isNaN(x) || isNaN(y) || isNaN(c)) {
+            alert("Please enter valid positive numbers only.");
+            location.reload(); // Reload the page to prompt again
+        }
+        document.getElementById("num1").innerHTML = x;
+        document.getElementById("num2").innerHTML = y;
+        document.getElementById("num3").innerHTML = c;
+        function handleTringleType() {
+            if (x == y && y == c) {
+                document.getElementById('tringleTypeResult').innerText = 'Triangle is Equilateral'
+            } else if (x == y || y == c || x == c) {
+                document.getElementById('tringleTypeResult').innerText = 'Triangle is Isosceles'
+            } else {
+                document.getElementById('tringleTypeResult').innerText = 'Triangle is Scalene/ Non of the above'
+            }
+        }
+        function checkPythagoreanTheorem() {
+            if ((x * x + y * y) == (c * c)) {
+                document.getElementById('tringleTypeResult').innerText = 'Pythagorean Theorem is satisfied'
+            } else {
+                document.getElementById('tringleTypeResult').innerText = 'Pythagorean Theorem is not satisfied'
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

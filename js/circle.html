@@ -1,0 +1,62 @@
+<html>
+
+<body>
+    <canvas id="canvas1" ></canvas>
+    <canvas id="canvas2" 
+    ></canvas>
+    <script>
+        // 1st circle cordinate 
+        let r1,x1,y1;
+        r1 = parseInt(prompt("Enter radius of first circle:"));
+        x1 = parseInt(prompt("Enter x-coordinate of first circle:"));
+        y1 = parseInt(prompt("Enter y-coordinate of first circle:"));
+
+        // 2nd circle cordinate 
+        let r2,x2,y2;
+        r2 = parseInt(prompt("Enter radius of second circle:"));
+        x2 = parseInt(prompt("Enter x-coordinate of second circle:"));
+        y2 = parseInt(prompt("Enter y-coordinate of second circle:"));
+
+        // Check for valid inputs
+        if (r1 <= 0 || r2 <= 0 || isNaN(r1) || isNaN(r2)) {
+            alert("Please enter valid positive numbers for radius.");
+            location.reload(); // Reload the page to prompt again
+        }
+
+        // Draw first circle
+        const canvas1 = document.getElementById('canvas1');
+        canvas1.style.border = '1px solid black';
+        canvas1.style.backgroundColor = 'cyan';
+        const ctx1 = canvas1.getContext('2d');
+        ctx1.beginPath();
+        ctx1.arc(x1, y1, r1, 0, 2 * Math.PI);
+        ctx1.stroke();
+
+        // Draw second circle
+        const canvas2 = document.getElementById('canvas2');
+        canvas2.style.border = '1px solid black';
+        canvas2.style.backgroundColor = 'red';
+        const ctx2 = canvas2.getContext('2d');
+        ctx2.beginPath();
+        ctx2.arc(x2, y2, r2, 0, 2 * Math.PI);
+        ctx2.stroke();
+
+        // // 1. Core Mathematical Inputs
+        // const radius = 50;
+        // const centerX = 100;
+        // const centerY = 100;
+
+        // // 2. Logic to generate the correct answer for your quiz
+        // const correctArea = Math.PI * Math.pow(radius, 2);
+
+        // // 3. Visual rendering input logic using HTML Canvas
+        // const canvas = document.getElementById("quizCanvas");
+        // const ctx = canvas.getContext("2d");
+
+        // ctx.beginPath();
+        // ctx.arc(centerX, centerY, radius, 0, 2 * Math.PI); // Uses X, Y, Radius, and Angles
+        // ctx.stroke();
+    </script>
+</body>
+
+</html>
